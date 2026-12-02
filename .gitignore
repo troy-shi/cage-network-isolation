@@ -1,0 +1,17 @@
+.DS_Store
+*.dmg
+*.exe
+*.deb
+*.apk
+*.qcow2
+*.img
+*.iso
+*.zip
+*.key
+*.pem
+.env
+.env.*
+.claude-cage/
+private/
+credentials/
+node_modules/
